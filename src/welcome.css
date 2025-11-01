@@ -1,0 +1,27 @@
+.welcome-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    width: 77vh;
+    flex-direction: column;
+    background: linear-gradient(
+        135deg,
+        #8d58b3
+    );
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+.welcome-container h1 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.4); /* subtle shadow for readability */
+}
+
+.welcome-container p {
+    font-size: 1.2rem;
+    color: #e0e0e0; /* lighter gray for contrast */
+    max-width: 600px;
+}
